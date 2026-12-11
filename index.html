@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="addings">
+      <input class="description" placeholder="description" />
+      <div class="error">
+        <input class="amount" placeholder="Amount" />
+        <p class="realerror">error</p>
+      </div>
+
+      <input class="category" placeholder="category" />
+      <input class="date" placeholder="" type="date" />
+      <button class="addButton">Add</button>
+    </div>
+    <div class="infodetails">
+      <div class="actualdetails">
+        <div class="list">Expense List</div>
+        <!-- <div class="filtertext">Filter by category, then rows</div> -->
+
+        <div class="totalrowcontainer">
+          <div class="rowinfo">
+            <div class="date1">05/12/2026</div>
+            <div class="item">Lunch</div>
+            <div class="reason">Food</div>
+            <div class="inamount">$12.00</div>
+            <button class="action">Delete</button>
+          </div>
+        </div>
+      </div>
+      <div class="empty"></div>
+      <div class="calculation">
+        <div class="total">
+          <div class="TotalText">Total</div>
+          <div class="totalAmount">$100</div>
+        </div>
+        <div class="updatecontainer">
+          <div class="rowUpdate">
+            <div class="reason1">Food</div>
+            <div class="amount1">$12.00</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

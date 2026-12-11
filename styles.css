@@ -1,0 +1,141 @@
+/*<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="addings">
+      <input class="description" placeholder="description" />
+      <input class="amount" placeholder="category" />
+      <input class="date" placeholder="Date" />
+      <button class="addButton">Add</button>
+    </div>
+    <div class="infodetails">
+      <div class="actualdetails">
+        <div class="list">Expense List</div>
+        <div class="filtertext">Filter by category, then rows</div>
+        <div class="rowinfo">
+          <div class="date">05/12/2026</div>
+          <div class="item">Lunch</div>
+          <div class="reason">Food</div>
+          <div class="inamount">$12.00</div>
+          <div class="action">Delete</div>
+        </div>
+      </div>
+      <div class="calculation">
+        <div class="someText">Totals per category</div>
+        <div class="updateText">Update on every change</div>
+        <div class="rowUpdate">
+          <div class="reason1">Food</div>
+          <div class="amount1">$12.00</div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
+*/
+
+* {
+  box-sizing: border-box;
+}
+
+.addings {
+  background-color: blue;
+  display: flex;
+  justify-content: center;
+  /* flex-direction:; */
+  height: 70px;
+
+  padding: 15px 0px 15px 0px;
+}
+
+.infodetails {
+  display: flex;
+  height: auto;
+  justify-content: space-evenly;
+  padding: 15px 0px 15px 0px;
+  background-color: rgb(98, 149, 98);
+}
+
+.actualdetails {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  width: 300px;
+}
+
+.rowinfo {
+  display: flex;
+  align-self: center;
+  justify-content: space-evenly;
+  width: 300px;
+  height: 20px;
+  background-color: black;
+  color: white;
+  padding-top: 2px;
+  padding-bottom: 2px;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.list {
+  align-self: center;
+  font-weight: bold;
+}
+
+.filtertext {
+  align-self: center;
+  font-style: italic;
+}
+
+.calculation {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+}
+
+.rowUpdate {
+  display: flex;
+  align-self: center;
+  width: 200px;
+  justify-content: space-evenly;
+  margin-top: 10px;
+}
+
+.empty {
+  height: auto;
+  width: 20px;
+  background-color: black;
+}
+
+.action {
+  font-size: 10px;
+}
+
+.total {
+  display: flex;
+  align-self: center;
+  width: 200px;
+  justify-content: space-evenly;
+  color: rgb(0, 0, 0);
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-size: larger;
+}
+
+.error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.totalrowcontainer {
+  height: auto;
+}
+
+.updatecontainer {
+  height: auto;
+}
